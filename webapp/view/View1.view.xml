@@ -1,0 +1,100 @@
+<mvc:View
+    controllerName="superops.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:f="sap.f"
+    displayBlock="true"
+>
+    <!-- <Page
+        title="Super Ops"
+        showHeader="false"
+        class="CustomPageCSS"
+        >
+        <VBox
+            class="page-center"
+            fitContainer="true"
+            >
+            <VBox class="glass-card">
+                <Title
+                    text="Login"
+                    class="glass-text"
+                />
+
+                <Input
+                    id="usernameInput"
+                    placeholder="Username"
+                    type="Text"
+                    class="glass-input"
+                    width="100%"
+                />
+
+                <HBox width="100%" alignItems="Center">
+                  <Input
+                      id="passwordInput"
+                      placeholder="Password"
+                      type="Password"
+                      class="glass-input"
+                      width="100%"
+                  >
+                      <layoutData>
+                          <FlexItemData growFactor="1" shrinkFactor="1" />
+                      </layoutData>
+                  </Input>
+                  <Button
+                      id="togglePwdBtn"
+                      icon="sap-icon://show"
+                      type="Transparent"
+                      press=".onTogglePasswordVisibility"
+                      tooltip="Show/Hide Password"
+                  >
+                      <layoutData>
+                          <FlexItemData growFactor="0" shrinkFactor="0" />
+                      </layoutData>
+                  </Button>
+              </HBox>
+
+
+
+                <HBox class="row-justified">
+                    <CheckBox text="Remember me" />
+                    <Link
+                        text="Forgot password?"
+                        press=".onForgotPassword"
+                    />
+                </HBox>
+
+                <Button
+                    text="Login"
+                    type="Emphasized"
+                    press=".onLoginPress"
+                    class="glass-login-btn"
+                />
+
+                <HBox class="row-center">
+                    <Text text="Don't have an account?" />
+                    <Link
+                        text="Register"
+                        press=".onRegister"
+                    />
+                </HBox>
+            </VBox>
+        </VBox>
+    </Page>  -->
+
+    <Page
+        title="SAPUI5 Socket Chat"
+        showNavButton="false"
+        class="sapUiContentPadding"
+    >
+        <VBox class="sapUiSmallMargin">
+            <Title text="Live Status (SSE)" level="H2" />
+
+            <Text id="txtOutput"
+                text="{statusModel>/typedText}"
+                wrapping="true"
+                class="sapUiLargeMargin sapUiTinyMarginTop" />
+        </VBox>
+
+    </Page>
+</mvc:View>

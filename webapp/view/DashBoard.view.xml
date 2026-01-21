@@ -1,0 +1,413 @@
+<mvc:View
+    controllerName="superops.controller.DashBoard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+>
+    <Page
+        class="dashboardPage"
+        showHeader="false"
+        enableScrolling="true"
+    >
+        <content>
+        
+            <!-- Profile -->
+            <VBox
+                justifyContent="Center"
+                alignItems="Center"
+                width="100%"
+                class="sapUiSmallMarginTop stickyProfileWrapper"
+                >
+                <!-- Card stays centered; width is fixed -->
+                <HBox
+                    width="20rem"
+                    justifyContent="SpaceBetween"
+                    alignItems="Center"
+                    class="dashboardProfileBoard"
+                >
+                    <Title
+                        text="Queen of My Sunshine 😘"
+                        level="H2"
+                    />
+
+                    <HBox
+                        justifyContent="End"
+                        alignItems="Center"
+                    >
+                        <Button
+                            icon="sap-icon://log"
+                            type="Transparent"
+                            press="onLogout"
+                        />
+                    </HBox>
+                </HBox>
+            </VBox>
+
+             <!-- First -->
+            <VBox
+                class="dashboardBoard sapUiSmallMarginTop sapUiSmallMarginBottom"
+                >
+                <!-- Left Panel -->
+                <VBox class="glassCard largeCard">
+                    <Title
+                        text="Good Morning, Jijo!"
+                        level="H1"
+                    />
+                    <Text text="Welcome Back !!" />
+                    <Title
+                        text="Members"
+                        class="sapUiLargeMarginTop"
+                    />
+                    <HBox class="membersRow">
+                        <Avatar
+                            initials="J"
+                            class="memberAvatar"
+                        />
+                        <Avatar
+                            initials="I"
+                            class="memberAvatar"
+                        />
+                        <Avatar
+                            initials="J"
+                            class="memberAvatar"
+                        />
+
+                        <Avatar
+                            initials="O"
+                            class="memberAvatar"
+                        />
+                    </HBox>
+                </VBox>
+
+                <!-- Camera -->
+                <VBox class="glassCard  centerContent">
+                    <Image
+                        src="css/Image/bg.jpg"
+                        class="cameraPreview"
+                    />
+                    <HBox class="iconRow">
+                        <Button
+                            icon="sap-icon://record"
+                            type="Transparent"
+                        />
+                        <Button
+                            icon="sap-icon://microphone"
+                            type="Transparent"
+                        />
+                        <Button
+                            icon="sap-icon://full-screen"
+                            type="Transparent"
+                            press="onFullScreenCamera"
+                        />
+                        <Button
+                            icon="sap-icon://log"
+                            type="Transparent"
+                        />
+                    </HBox>
+                </VBox>
+
+                <!-- Weather -->
+                <VBox class="weatherCard glassCard">
+                    <!-- Top Row: Temperature & Day -->
+                    <HBox
+                        justifyContent="SpaceBetween"
+                        alignItems="Center"
+                    >
+                        <VBox>
+                            <HBox>
+                                <Title
+                                    text="23 °C"
+                                    level="H2"
+                                />
+                                <Text
+                                    text="| °F"
+                                    class="unitSwitch"
+                                />
+                            </HBox>
+                            <Text text="Fri" />
+                        </VBox>
+                        <VBox class="alignRight">
+                            <Title
+                                text="Friday"
+                                level="H3"
+                            />
+                            <Text text="05 Sep 2025" />
+                        </VBox>
+                    </HBox>
+
+                    <!-- Separator -->
+                    <HBox
+                        class="weatherSeparator"
+                        height="1px"
+                    />
+
+                    <!-- Middle Row: Humidity & Wind -->
+                    <HBox
+                        justifyContent="SpaceAround"
+                        class="sapUiSmallMarginTop sapUiSmallMarginBottom"
+                    >
+                        <!-- Humidity -->
+                        <VBox class="weatherBox">
+                            <HBox
+                                alignItems="Center"
+                                justifyContent="Center"
+                            >
+                                <Text
+                                    text="56%"
+                                    class="weatherValue"
+                                />
+                            </HBox>
+                            <Text
+                                text="Humidity"
+                                class="weatherLabel"
+                            />
+                        </VBox>
+
+                        <!-- Wind -->
+                        <VBox class="weatherBox">
+                            <HBox
+                                alignItems="Center"
+                                justifyContent="Center"
+                            >
+                                <Text
+                                    text="25 km/h"
+                                    class="weatherValue"
+                                />
+                            </HBox>
+                            <Text
+                                text="Wind Speed"
+                                class="weatherLabel"
+                            />
+                        </VBox>
+                    </HBox>
+
+                    <!-- Separator -->
+                    <HBox
+                        class="weatherSeparator"
+                        height="1px"
+                    />
+
+                    <!-- Bottom Row: Forecast -->
+                    <HBox
+                        justifyContent="SpaceBetween"
+                        class="forecastRow"
+                    >
+                        <VBox class="forecastItem activeDay">
+                            <core:Icon
+                                src="sap-icon://cloud"
+                                width="24px"
+                            />
+                            <Text text="Fri" />
+                            <Text text="30° | 22°" />
+                        </VBox>
+                        <VBox class="forecastItem">
+                            <core:Icon
+                                src="sap-icon://tag-cloud-chart"
+                                width="24px"
+                            />
+                            <Text text="Sat" />
+                            <Text text="28° | 20°" />
+                        </VBox>
+                        <VBox class="forecastItem">
+                            <core:Icon
+                                src="sap-icon://cloud"
+                                width="24px"
+                            />
+                            <Text text="Sun" />
+                            <Text text="31° | 23°" />
+                        </VBox>
+                        <VBox class="forecastItem">
+                            <core:Icon
+                                src="sap-icon://tag-cloud-chart"
+                                width="24px"
+                            />
+                            <Text text="Mon" />
+                            <Text text="29° | 19°" />
+                        </VBox>
+                    </HBox>
+                </VBox>
+
+                <!-- Air -->
+                <VBox class="glassCard airconCard">
+                    <!-- Top Row -->
+                    <HBox
+                        justifyContent="SpaceBetween"
+                        alignItems="Center"
+                    >
+                        <VBox>
+                            <Title
+                                text="Air Conditioner"
+                                level="H3"
+                            />
+                            <Text text="Living Room" />
+                        </VBox>
+                        <HBox alignItems="Center">
+                            <Button
+                                icon="sap-icon://log"
+                                type="Transparent"
+                            />
+                        </HBox>
+                    </HBox>
+
+                    <!-- Dial -->
+                    <VBox class="dialContainer">
+                        <core:HTML
+                            id="dialHtml"
+                            content="&lt;div style='
+                                position: relative;
+                                width: clamp(100px, 30vw, 160px);
+                                height: clamp(100px, 30vw, 160px);
+                                margin: auto;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                            '&gt;
+                                &lt;div id='roundSlider' style='
+                                    position: absolute;
+                                    top: 50%;
+                                    left: 50%;
+                                    transform: translate(-50%, -50%);
+                                    width: 80%;
+                                    height: 80%;
+                                '&gt;&lt;/div&gt;
+                                &lt;div id='centerValue' style='
+                                    position: absolute;
+                                    top: calc(50% + 30px); /* 🔹 nudges text down */
+                                    left: 50%;
+                                    transform: translate(-50%, -50%);
+                                    font-size: clamp(14px, 3vw, 20px);
+                                    font-weight: bold;
+                                    color: white;
+                                    text-shadow: 0 0 6px rgba(255,255,255,0.6), 0 0 12px rgba(0,0,0,0.4);
+                                    line-height: 1; /* tighter alignment */
+                                '&gt;
+                                    25°C
+                                &lt;/div&gt;
+                            &lt;/div&gt;"
+                        />
+                    </VBox>
+
+                    <!-- Bottom Row -->
+                    <HBox justifyContent="SpaceAround">
+                        <Button
+                            text="Fan"
+                            icon="sap-icon://overview-chart"
+                            type="Transparent"
+                        />
+                        <Button
+                            text="Timer"
+                            icon="sap-icon://fob-watch"
+                            type="Transparent"
+                        />
+                        <Button
+                            text="Mode"
+                            icon="sap-icon://light-mode"
+                            type="Transparent"
+                        />
+                    </HBox>
+                </VBox>
+
+                <!-- Smart TV -->
+                <VBox class="glassCard smartTvCard">
+                    <HBox
+                        justifyContent="SpaceBetween"
+                        alignItems="Center"
+                    >
+                        <VBox>
+                            <Text
+                                text="TV"
+                                class="smartTvLabel"
+                            />
+                            <Text
+                                text="Singer SmartTV"
+                                class="smartTvSubLabel"
+                            />
+                        </VBox>
+                        <Button
+                            icon="sap-icon://log"
+                            type="Transparent"
+                        />
+                    </HBox>
+                    <FlexBox
+                        direction="Row"
+                        wrap="Wrap"
+                        justifyContent="Center"
+                        class="appRow"
+                    >
+                        <Image
+                            src="css/Image/netflix.png"
+                            class="appIcon"
+                        />
+                        <Image
+                            src="css/Image/lana-del-rey.jpg"
+                            class="appIcon"
+                        />
+                        <Image
+                            src="css/Image/netflix.png"
+                            class="appIcon"
+                        />
+                        <Image
+                            src="css/Image/lana-del-rey.jpg"
+                            class="appIcon"
+                        />
+                        <Image
+                            src="css/Image/lana-del-rey.jpg"
+                            class="appIcon"
+                        />
+                        <Image
+                            src="css/Image/netflix.png"
+                            class="appIcon"
+                        />
+                        <Image
+                            src="css/Image/lana-del-rey.jpg"
+                            class="appIcon"
+                        />
+                        <Button
+                            icon="sap-icon://add"
+                            type="Transparent"
+                            class="addAppBtn"
+                        />
+                    </FlexBox>
+                </VBox>
+
+                <!-- Music Player -->
+                <VBox class="glassCard mediumCard">
+                    <Title text="Lana Del Rey — Summertime Sadness" />
+
+                    <Image
+                        src="css/Image/lana-del-rey.jpg"
+                        class="cameraPreview sapUiSmallMarginTop"
+                    />
+                   <core:HTML id="hiddenAudioHtml"
+                        content="&lt;audio id=&quot;hiddenAudio&quot;&gt;&lt; type=&quot;audio/mpeg&quot;&gt;&lt;/audio&gt;"
+                    />
+
+                    <HBox class="iconRow">
+                        <Button
+                            icon="sap-icon://media-rewind"
+                            type="Transparent"
+                        />
+                        <Button
+                            icon="sap-icon://media-pause"
+                            type="Transparent"
+                            press=".onStopAudio"
+                        />
+                        <Button
+                            icon="sap-icon://media-play"
+                            type="Transparent"
+                            press=".onPlayAudio"
+                        />
+                        <Button
+                            icon="sap-icon://media-forward"
+                            type="Transparent"
+                        />
+                    </HBox>
+                </VBox>
+            </VBox>
+            
+        </content>
+    </Page>
+
+    
+</mvc:View>
